@@ -1,0 +1,43 @@
+Package: bla
+Architecture: arm64
+Version: 3.17.1
+Priority: optional
+Section: utils
+Maintainer: Alexandre Strube <a.strube@fz-juelich.de>
+Installed-Size: 4664
+Depends: libc6 (>= 2.34), libasound2t64 | libasound2, libdbus-1-3, libgcc-s1
+Recommends: ripgrep, git
+Filename: pool/main/bla_3.17.1_arm64.deb
+Size: 1748936
+MD5sum: 448859ad76e4aab1728db4781df03730
+SHA1: 090360b2c0592c858a825ff0a86db21343f596ef
+SHA256: b1d0d1403e67b034776052054fb2b578f086190e8bfaccb7fe928a22689e3959
+SHA512: 8e361fccfeadc4fbf0e14b0a65d0032a95eae3a153b479ac3edf44558d511a8ce72fb6098f4a5483fd721b7bb3417e6ff1ab4cb388509dd4cd82274a9de094cb
+Homepage: https://surak.github.io/blablador-ios/
+Description: command-line coding agent for the Helmholtz Blablador AI service
+ bla talks to Helmholtz Blablador, the AI inference service of the Jülich
+ Supercomputing Centre, or to any OpenAI-compatible endpoint. It reads,
+ searches and edits the files of a project, runs commands after asking, and
+ keeps sessions that can be resumed. Updates come with apt.
+
+Package: blablador-desktop
+Architecture: arm64
+Version: 3.17.1
+Priority: optional
+Section: utils
+Maintainer: Alexandre Strube <a.strube@fz-juelich.de>
+Installed-Size: 26080
+Depends: libc6 (>= 2.35), libasound2t64 | libasound2, libdbus-1-3, libgcc-s1, libxkbcommon0, libegl1 | libgl1, libx11-6 | libwayland-client0
+Recommends: bla, libxcursor1, libxrandr2, libxi6, libwayland-egl1, gnome-keyring | kwalletmanager
+Filename: pool/main/blablador-desktop_3.17.1_arm64.deb
+Size: 7270228
+MD5sum: a1db3ac9c218c5d7ed7a40cf0c97caf4
+SHA1: 51967469e7d2d24db3d8b3c58566bb33b7abb619
+SHA256: e145f804bbde8e1f46bfec31147a95d98bc8352265ecf7a4b5ed16a0effd012a
+SHA512: 4a90b7d47803f8d58aedffee476da8ad25eb194b94dacfe4f79e3088306f030ea439b48a50a278c0f18ea589836c668cb1e62eaecd06f8ba6cb2dd73d927fb9b
+Homepage: https://surak.github.io/blablador-ios/
+Description: desktop app for the Helmholtz Blablador AI service
+ Chat with the models of Helmholtz Blablador, the AI inference service of the
+ Jülich Supercomputing Centre: documents and knowledge bases, web search,
+ pictures, video and speech, with the chats kept encrypted on this computer.
+
