@@ -1,27 +1,5 @@
 Package: bla
 Architecture: amd64
-Version: 3.18.2
-Priority: optional
-Section: utils
-Maintainer: Alexandre Strube <a.strube@fz-juelich.de>
-Installed-Size: 7136
-Depends: libc6 (>= 2.34), libasound2t64 | libasound2, libdbus-1-3, libgcc-s1
-Recommends: ripgrep, git
-Filename: pool/main/bla_3.18.2_amd64.deb
-Size: 2594846
-MD5sum: 763ba46452541b8cee4f24f9369dc3b9
-SHA1: b2f994df49c89cb3d78ecd6a47728c42b980308f
-SHA256: d2fd90c8205aac2b292fff8c3afb6b34ae491e4820cec702f00d39db263b9813
-SHA512: 16d07d6692e1fe966191f9f22df31751208f27dc49beccc4499d0ccb54c43d1bd905f94ad85090989adeb1e2d8536f21e1a6d00c19def97a331a29ccd3ef55fd
-Homepage: https://surak.github.io/blablador-ios/
-Description: command-line coding agent for the Helmholtz Blablador AI service
- bla talks to Helmholtz Blablador, the AI inference service of the Jülich
- Supercomputing Centre, or to any OpenAI-compatible endpoint. It reads,
- searches and edits the files of a project, runs commands after asking, and
- keeps sessions that can be resumed. Updates come with apt.
-
-Package: bla
-Architecture: amd64
 Version: 3.18.3
 Priority: optional
 Section: utils
@@ -64,26 +42,27 @@ Description: command-line coding agent for the Helmholtz Blablador AI service
  searches and edits the files of a project, runs commands after asking, and
  keeps sessions that can be resumed. Updates come with apt.
 
-Package: blablador-desktop
+Package: bla
 Architecture: amd64
-Version: 3.18.2
+Version: 3.18.5
 Priority: optional
 Section: utils
 Maintainer: Alexandre Strube <a.strube@fz-juelich.de>
-Installed-Size: 28384
-Depends: libc6 (>= 2.35), libasound2t64 | libasound2, libdbus-1-3, libgcc-s1, libxkbcommon0, libegl1 | libgl1, libx11-6 | libwayland-client0, libgtk-3-0t64 | libgtk-3-0
-Recommends: bla, libxcursor1, libxrandr2, libxi6, libwayland-egl1, gnome-keyring | kwalletmanager
-Filename: pool/main/blablador-desktop_3.18.2_amd64.deb
-Size: 8753916
-MD5sum: 6fe03b5b73e5202be4f04517498c2865
-SHA1: e9e86d550086a150d5405bb845c1544b6433aa48
-SHA256: 47dfa166a63f343bd4615023ec51e5ced484141297da02b6d9fdc7421805d080
-SHA512: 15b40069dd48bcca7e822e017d4cb9ab298e6927f4a3434fb2392446865d4aae6379053b2768ad53c0abf174d9d1b5691d0b3e3d5710359816b19a5f0e4bb061
+Installed-Size: 7136
+Depends: libc6 (>= 2.34), libasound2t64 | libasound2, libdbus-1-3, libgcc-s1
+Recommends: ripgrep, git
+Filename: pool/main/bla_3.18.5_amd64.deb
+Size: 2595648
+MD5sum: cfb6c22b00ae745c9f03b2e40dcf44d3
+SHA1: 683e32115a6492e6132e41bd981e028d4167abb9
+SHA256: a1777e18235ba33259271c76e20e1d83ad94292b41bad4afb4465376e7350935
+SHA512: 4088875c3be4ad5a17ea58eba7adfe304112e010b877e30873d58ed6672b56b2bc82b93f4ed9724a2e49eb7c7ac048922c6554f8aba5634f13538488fbb4260c
 Homepage: https://surak.github.io/blablador-ios/
-Description: desktop app for the Helmholtz Blablador AI service
- Chat with the models of Helmholtz Blablador, the AI inference service of the
- Jülich Supercomputing Centre: documents and knowledge bases, web search,
- pictures, video and speech, with the chats kept encrypted on this computer.
+Description: command-line coding agent for the Helmholtz Blablador AI service
+ bla talks to Helmholtz Blablador, the AI inference service of the Jülich
+ Supercomputing Centre, or to any OpenAI-compatible endpoint. It reads,
+ searches and edits the files of a project, runs commands after asking, and
+ keeps sessions that can be resumed. Updates come with apt.
 
 Package: blablador-desktop
 Architecture: amd64
@@ -121,6 +100,27 @@ MD5sum: 54dff50eb909b12858bfdd695172d145
 SHA1: 8ec57a0fe8d63e2ea004f18c87514b4fb1cd78da
 SHA256: b73fbee40192bc119c33fc7cf2acc56d364c6d2e17fdc3e666a4cbb91eddf032
 SHA512: 476b8e57695e885a3d28d2635c061730c312400b188830764ec167b160b32b4a485cc5cc515887afe7a6a136c77177a5eb2f1b33d5ce5d2aa1f6d80ba062a3ce
+Homepage: https://surak.github.io/blablador-ios/
+Description: desktop app for the Helmholtz Blablador AI service
+ Chat with the models of Helmholtz Blablador, the AI inference service of the
+ Jülich Supercomputing Centre: documents and knowledge bases, web search,
+ pictures, video and speech, with the chats kept encrypted on this computer.
+
+Package: blablador-desktop
+Architecture: amd64
+Version: 3.18.5
+Priority: optional
+Section: utils
+Maintainer: Alexandre Strube <a.strube@fz-juelich.de>
+Installed-Size: 28376
+Depends: libc6 (>= 2.35), libasound2t64 | libasound2, libdbus-1-3, libgcc-s1, libxkbcommon0, libegl1 | libgl1, libx11-6 | libwayland-client0, libgtk-3-0t64 | libgtk-3-0
+Recommends: bla, libxcursor1, libxrandr2, libxi6, libwayland-egl1, gnome-keyring | kwalletmanager
+Filename: pool/main/blablador-desktop_3.18.5_amd64.deb
+Size: 8738234
+MD5sum: b1ab6ff71c09af6b0ee3cfe2b9c92dbc
+SHA1: 1ea687b6f4bafc1d5ed7219eaef80a27527b1e25
+SHA256: 8e8117551c4e83aace32e8f14e82b782916911ed0afe808f38c28f2a91931a58
+SHA512: 8b1d5f71fc6012ee97254e3c356cc74c64927ac133e3ecfb09b8bbbfb03a57fe53cedbfef3dda4891f9570b44ae24b438b58a5572def4e75288a05de1cbb10e3
 Homepage: https://surak.github.io/blablador-ios/
 Description: desktop app for the Helmholtz Blablador AI service
  Chat with the models of Helmholtz Blablador, the AI inference service of the
